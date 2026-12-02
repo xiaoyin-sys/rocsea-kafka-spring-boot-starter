@@ -6,11 +6,7 @@
 
 基于 Java 8、Spring Boot `2.3.12.RELEASE`、Spring Framework `5.2.15.RELEASE`、Spring Kafka `2.5.14.RELEASE`、Kafka Clients `2.5.1` 和 Jackson `2.11.4` 构建。依赖版本由 Spring Boot BOM 管理，构建依赖从 Maven Central 解析。
 
-在项目根目录构建并安装到本地 Maven 仓库。
-
-```shell
-mvn clean install
-```
+已发布到 [Maven Central](https://repo.maven.apache.org/maven2/io/github/xiaoyin-sys/rocsea-kafka-spring-boot-starter/1.0.0/)。
 
 在使用 Spring Boot `2.3.12.RELEASE` 父 POM 或 BOM 的宿主应用中添加以下依赖。宿主需要提供 Spring Boot 运行环境和 `spring-kafka`。Kafka 依赖的版本由宿主的 BOM 管理。
 
@@ -28,6 +24,12 @@ mvn clean install
     <artifactId>rocsea-kafka-spring-boot-starter</artifactId>
     <version>1.0.0</version>
 </dependency>
+```
+
+如需从源码构建，在项目根目录运行以下命令，将构件安装到本地 Maven 仓库。
+
+```shell
+mvn clean install
 ```
 
 ## 快速开始

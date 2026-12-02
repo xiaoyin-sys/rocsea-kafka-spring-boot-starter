@@ -24,7 +24,7 @@ mvn clean install
     <artifactId>spring-kafka</artifactId>
 </dependency>
 <dependency>
-    <groupId>com.rocsea</groupId>
+    <groupId>io.github.xiaoyin-sys</groupId>
     <artifactId>rocsea-kafka-spring-boot-starter</artifactId>
     <version>1.0.0</version>
 </dependency>

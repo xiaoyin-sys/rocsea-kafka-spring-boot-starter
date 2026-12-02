@@ -1,0 +1,3 @@
+# Modified for Rocsea Kafka Spring Boot Starter 1.0.0.
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+com.rocsea.kafka.RocseaKafkaAutoConfiguration
